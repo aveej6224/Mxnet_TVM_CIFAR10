@@ -1,7 +1,7 @@
 
 # MXNet → ONNX → TVM (CUDA) on CIFAR‑10
 
-End‑to‑end project you can show in interviews: train a ResNet‑18 on CIFAR‑10 with **MXNet**, export to **ONNX**, compile and **tune** with **Apache TVM** for **RTX A2000 (GA106, `sm_86`)**, and run a neat inference CLI (single or multiple images) with CSV export.
+End‑to‑end project : train a ResNet‑18 on CIFAR‑10 with **MXNet**, export to **ONNX**, compile and **tune** with **Apache TVM** for **RTX A2000 (GA106, `sm_86`)**, and run a neat inference CLI (single or multiple images) with CSV export.
 
 ---
 
