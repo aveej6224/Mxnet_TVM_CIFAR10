@@ -1,0 +1,19 @@
+name: mxnet-tvm
+channels: [conda-forge, defaults]
+dependencies:
+  - python=3.10
+  - cmake
+  - ninja
+  - llvm=14
+  - clang=14
+  - pip
+  - pip:
+      - numpy
+      - pillow
+      - matplotlib
+      - onnx
+      - onnxruntime
+      - decorator
+      - psutil
+      - tqdm
+      - mxnet-cu118==1.9.1

@@ -1,0 +1,2 @@
+image,latency_ms,top1_id,top2_id,top3_id,top4_id,top5_id,top1_label,top2_label,top3_label,top4_label,top5_label,top1_prob,top2_prob,top3_prob,top4_prob,top5_prob
+samples/cifar_test0.jpg,0.42,3,5,7,2,4,cat,dog,horse,bird,deer,0.924122,0.072008,0.002308,0.000696,0.000221
